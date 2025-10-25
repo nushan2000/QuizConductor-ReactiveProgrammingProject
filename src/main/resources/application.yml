@@ -1,0 +1,12 @@
+spring:
+  r2dbc:
+    url: r2dbc:mysql://localhost:3306/reactive_quiz_db
+    username: root
+    password: "@123"
+
+  sql:
+    init:
+      mode: always
+
+server:
+  port: 8080
